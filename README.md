@@ -1,8 +1,19 @@
 # CastlevaniaAriaOfSorrowRecomp
 
-[![Platform](https://img.shields.io/badge/platform-Windows-blue)](#prerequisites)
-[![Language](https://img.shields.io/badge/language-C%2B%2B20-orange)](#what-static-recompilation-means-here)
-[![License](https://img.shields.io/badge/license-PolyForm--Noncommercial--1.0.0-blue)](LICENSE)
+<p align="center"><img src="docs/media/banner.svg" alt="Castlevania Aria of Sorrow Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: GBA" src="https://img.shields.io/badge/original-GBA-6552a5?style=flat-square">
+  <img alt="target: Windows" src="https://img.shields.io/badge/target-Windows-0078D4?style=flat-square">
+  <a href="https://github.com/mstan/gbarecomp"><img alt="framework: GBARecomp" src="https://img.shields.io/badge/framework-GBARecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="integration license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/integration%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Framework reproducibility blocked" src="https://img.shields.io/badge/status-Framework%20reproducibility%20blocked-b38a42?style=flat-square">
+  <a href="https://github.com/Zaxaerith/CastlevaniaAriaOfSorrowRecomp/releases"><img alt="Published release" src="https://img.shields.io/github/v/release/Zaxaerith/CastlevaniaAriaOfSorrowRecomp?style=flat-square&amp;include_prereleases"></a>
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/CastlevaniaAriaOfSorrowRecomp/releases">Releases</a> · <a href="https://github.com/Zaxaerith/CastlevaniaAriaOfSorrowRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM and BIOS · See verified scope below</p>
+
+---
 
 Native static recompilation of **Castlevania: Aria of Sorrow (GBA, USA)** into a standalone Windows executable, built on the [GBARecomp](https://github.com/mstan/gbarecomp) framework.
 
